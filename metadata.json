@@ -1,0 +1,6 @@
+{
+  "name": "Community Hero - Proof-of-Fix Engine",
+  "description": "A dashboard utilizing AI to process and audit community civic issues based on image evidence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
